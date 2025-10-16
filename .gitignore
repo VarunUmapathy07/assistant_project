@@ -1,0 +1,19 @@
+# secrets / credentials
+.env
+token.json
+token.pickle
+credentials.json
+
+# local data / logs
+*.db
+sync_log.txt
+
+# python / venv
+__pycache__/
+*.pyc
+.venv/
+
+# editor/OS
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,64 @@
+# -------------------------------
+# 🔎 BASIC FUNCTIONALITY TESTS
+# -------------------------------
+
+# 1. Assignments
+python main.py today
+python main.py overdue
+
+# 2. Calendar Sync
+python main.py pushcanvas dry   # preview, should show "New" or "Linked"
+python main.py pushcanvas       # actually push assignments to Calendar
+
+# 3. Free Time
+python main.py freetime today
+python main.py freetime tomorrow
+
+# 4. Smart Planning
+python main.py suggest          # see assignment suggestions
+python main.py planfree "study" # block free slots with Study events
+python main.py myplan           # weekly plan with assignments distributed
+
+# 5. Summaries
+python main.py myday            # today’s summary (classes, events, assignments, free time)
+python main.py myday tomorrow   # tomorrow’s summary
+python main.py myweek           # 7-day overview of events + assignments
+
+# 6. System Check
+python main.py check            # full health check
+
+# -------------------------------
+# 🆕 PASS 1 EXTENSIONS (Manual Tests + Smarter Blocks)
+# -------------------------------
+
+# 7. Manual Test/Quiz
+python main.py addtest "History Midterm" "2025-10-12 09:00" --est 2
+
+# 8. Combined Flow
+python main.py sync
+python main.py myday
+python main.py suggest
+python main.py myplan
+
+# Assignments
+python main.py today
+python main.py overdue
+
+# Degree plan
+python main.py plancheck
+
+# Free time + planning
+python main.py freetime
+python main.py freetime-tomorrow
+python main.py suggest
+python main.py planfree
+python main.py myplan
+
+# Calendar sync
+python main.py pushcanvas dry       # preview assignments
+python main.py pushcanvas           # push assignments
+python main.py pushschedule dry     # preview schedule
+python main.py pushschedule         # push schedule
+
+# Manual tests/quizzes
+python main.py addtest "History Midterm" "2025-10-12 09:00" --est 2

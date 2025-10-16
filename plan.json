@@ -1,0 +1,48 @@
+{
+  "terms": [
+    {
+      "name": "Fall 2025",
+      "courses": [
+        { "code": "ENG 0701", "title": "Analytical Reading & Writing Prep", "source": "temple" },
+        { "code": "CIS 0835", "title": "Cyberspace & Society", "source": "temple" },
+        { "code": "CIS 1001", "title": "Intro Seminar", "source": "temple" },
+        { "code": "World Society 0857", "title": "GenEd World Society", "source": "temple" },
+        { "code": "MTH 167", "title": "Precalculus w/ Trig", "source": "nova", "optional": true }
+      ]
+    },
+    {
+      "name": "Spring 2026",
+      "courses": [
+        { "code": "CIS 1051", "title": "Programming in Python", "source": "temple" },
+        { "code": "CIS 1068", "title": "Program Design & Abstraction", "source": "temple" },
+        { "code": "PSY 1001", "title": "Intro to Psychology", "source": "temple" },
+        { "code": "Theater 0825", "title": "Theater Experience", "source": "temple" },
+        { "code": "MTH 263", "title": "Calculus I", "source": "nova", "optional": true }
+      ]
+    },
+    {
+      "name": "Summer 2026",
+      "courses": [
+        { "code": "CSC 202", "title": "Computer Science II (Java)", "source": "nova" },
+        { "code": "MTH 288", "title": "Discrete Math", "source": "nova" }
+      ]
+    },
+    {
+      "name": "Fall 2026",
+      "courses": [
+        { "code": "CIS 2168", "title": "Data Structures", "source": "temple" },
+        { "code": "CIS 2107", "title": "Systems Programming", "source": "temple" },
+        { "code": "MATH 2031", "title": "Probability & Statistics", "source": "temple" },
+        { "code": "MTH 266", "title": "Linear Algebra", "source": "nova", "optional": true }
+      ]
+    },
+    {
+      "name": "Spring 2027",
+      "courses": [
+        { "code": "CIS 2109", "title": "Database Systems", "source": "temple" },
+        { "code": "CIS 3329", "title": "Network Architectures", "source": "temple" },
+        { "code": "Lab Science", "title": "GenEd Earth/Env Sci", "source": "temple" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "semesters": [
+    {
+      "name": "Default Semester",
+      "classes": [
+        {
+          "name": "English 0701",
+          "days": "MW",
+          "start": "3:00 PM",
+          "end": "4:40 PM",
+          "location": "Mazur 945"
+        },
+        {
+          "name": "Math 0702 - Intermediate Algebra",
+          "days": "MWF",
+          "start": "8:00 AM",
+          "end": "9:10 AM",
+          "location": "Wachman 213"
+        },
+        {
+          "name": "CIS 0835 - Cyberspace, Technology & Society",
+          "days": "MWF",
+          "start": "2:00 PM",
+          "end": "2:50 PM",
+          "location": "SERC 319"
+        },
+        {
+          "name": "CIS 1001 - Intro to Academics in Computer Science",
+          "days": "F",
+          "start": "10:00 AM",
+          "end": "10:50 AM",
+          "location": "SERC 110AB"
+        },
+        {
+          "name": "SCTC 1001 - CST's First-Year Seminar",
+          "days": "M",
+          "start": "12:00 PM",
+          "end": "12:50 PM",
+          "location": "Tuttleman 309"
+        }
+      ]
+    }
+  ]
+}
