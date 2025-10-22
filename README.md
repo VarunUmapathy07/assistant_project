@@ -1,4 +1,4 @@
-# 🎓 Canvas → Google Calendar Assistant (GPT-5 Edition)
+# 🎓 Canvas → Google Calendar Assistant 
 
 An AI-powered productivity assistant that automatically syncs your **Canvas LMS assignments**, **class schedules**, and **study plans** directly into **Google Calendar** — powered by GPT-5.
 
@@ -84,9 +84,3 @@ Coming soon — interactive video + free web version for testing.
 Varun Umapathy
 Built with ❤️ for productivity and students everywhere.
 
-yaml
-Copy code
-
----
-
-Would you like me to generate the `.txt` and `.md` files for download (so you can drop them straight into your project folder)?
