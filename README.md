@@ -39,18 +39,14 @@ pip install -r requirements.txt
 2️⃣ Setup Environment
 Create a .env file based on .env.example and include:
 
-bash
-Copy code
 CANVAS_API_KEY=your_canvas_token
 GOOGLE_CLIENT_ID=your_google_client_id
 GOOGLE_CLIENT_SECRET=your_google_secret
 3️⃣ Authenticate Google
-bash
-Copy code
+
 python bootstrap.py
+
 4️⃣ Run CLI
-bash
-Copy code
 python main.py help
 💡 Example Commands
 bash
